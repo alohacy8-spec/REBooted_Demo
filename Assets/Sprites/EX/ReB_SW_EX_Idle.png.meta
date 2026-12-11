@@ -1,0 +1,1328 @@
+fileFormatVersion: 2
+guid: 9f582b11811511f4e9f971be5a73e428
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3270739514196393736
+    second: ReB_SW_EX_Idle_0
+  - first:
+      213: 4415802853725268817
+    second: ReB_SW_EX_Idle_1
+  - first:
+      213: 6669164145571469768
+    second: ReB_SW_EX_Idle_2
+  - first:
+      213: -262951620834939359
+    second: ReB_SW_EX_Idle_3
+  - first:
+      213: -2737819363717703776
+    second: ReB_SW_EX_Idle_4
+  - first:
+      213: -1370711130019715561
+    second: ReB_SW_EX_Idle_5
+  - first:
+      213: 4587223760265068330
+    second: ReB_SW_EX_Idle_6
+  - first:
+      213: -465726684126863330
+    second: ReB_SW_EX_Idle_7
+  - first:
+      213: -496944203909878541
+    second: ReB_SW_EX_Idle_8
+  - first:
+      213: 1793684433605494681
+    second: ReB_SW_EX_Idle_9
+  - first:
+      213: 8832083439172672197
+    second: ReB_SW_EX_Idle_10
+  - first:
+      213: -6205144846046062211
+    second: ReB_SW_EX_Idle_11
+  - first:
+      213: -6075670854345890196
+    second: ReB_SW_EX_Idle_12
+  - first:
+      213: -2240702131401346833
+    second: ReB_SW_EX_Idle_13
+  - first:
+      213: 6798871260707102633
+    second: ReB_SW_EX_Idle_14
+  - first:
+      213: 3619108688327506395
+    second: ReB_SW_EX_Idle_15
+  - first:
+      213: -6449621237277871375
+    second: ReB_SW_EX_Idle_16
+  - first:
+      213: -1371007763236026806
+    second: ReB_SW_EX_Idle_17
+  - first:
+      213: -2532092039233416078
+    second: ReB_SW_EX_Idle_18
+  - first:
+      213: -1090700289842881228
+    second: ReB_SW_EX_Idle_19
+  - first:
+      213: -2133306033880213350
+    second: ReB_SW_EX_Idle_20
+  - first:
+      213: 1652511568625266309
+    second: ReB_SW_EX_Idle_21
+  - first:
+      213: 3385069738579466158
+    second: ReB_SW_EX_Idle_22
+  - first:
+      213: -595233204190862099
+    second: ReB_SW_EX_Idle_23
+  - first:
+      213: -3189823148753831924
+    second: ReB_SW_EX_Idle_24
+  - first:
+      213: -6826347711200961116
+    second: ReB_SW_EX_Idle_25
+  - first:
+      213: -2001357080138713493
+    second: ReB_SW_EX_Idle_26
+  - first:
+      213: -7667863304304910571
+    second: ReB_SW_EX_Idle_27
+  - first:
+      213: 6300677288353523035
+    second: ReB_SW_EX_Idle_28
+  - first:
+      213: -4180186590692751310
+    second: ReB_SW_EX_Idle_29
+  - first:
+      213: -5622195846162475642
+    second: ReB_SW_EX_Idle_30
+  - first:
+      213: -259562044878563554
+    second: ReB_SW_EX_Idle_31
+  - first:
+      213: 6454228357789540605
+    second: ReB_SW_EX_Idle_32
+  - first:
+      213: 2503265149393167854
+    second: ReB_SW_EX_Idle_33
+  - first:
+      213: 481915105869766563
+    second: ReB_SW_EX_Idle_34
+  - first:
+      213: -8809499978608044589
+    second: ReB_SW_EX_Idle_35
+  - first:
+      213: -5847394496001161239
+    second: ReB_SW_EX_Idle_36
+  - first:
+      213: -6485281753568921523
+    second: ReB_SW_EX_Idle_37
+  - first:
+      213: 1620416422772831558
+    second: ReB_SW_EX_Idle_38
+  - first:
+      213: 4194088001859922779
+    second: ReB_SW_EX_Idle_39
+  - first:
+      213: -6869609221104442022
+    second: ReB_SW_EX_Idle_40
+  - first:
+      213: 5819646098677324528
+    second: ReB_SW_EX_Idle_41
+  - first:
+      213: -1084838402714979088
+    second: ReB_SW_EX_Idle_42
+  - first:
+      213: 3684445795613247955
+    second: ReB_SW_EX_Idle_43
+  - first:
+      213: -8399183319397959754
+    second: ReB_SW_EX_Idle_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 3097
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f72805240046d20800000000000000
+      internalID: 3270739514196393736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 3097
+        width: 488
+        height: 772
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b637eac45184d30800000000000000
+      internalID: 4415802853725268817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 3097
+        width: 487
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c91f85a471ad8c50800000000000000
+      internalID: 6669164145571469768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 3097
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e250fd4eec95cf0800000000000000
+      internalID: -262951620834939359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 3097
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a79b665bcf410ad0800000000000000
+      internalID: -2737819363717703776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 2709
+        y: 3097
+        width: 487
+        height: 770
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71620855d714afce0800000000000000
+      internalID: -1370711130019715561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 3250
+        y: 3097
+        width: 487
+        height: 770
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fb4dfa4b719af30800000000000000
+      internalID: 4587223760265068330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 3771
+        y: 3097
+        width: 487
+        height: 770
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10a23e5c086989f0800000000000000
+      internalID: -465726684126863330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 4295
+        y: 3097
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc23c421ef7a19f0800000000000000
+      internalID: -496944203909878541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 2323
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99704303d7274e810800000000000000
+      internalID: 1793684433605494681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_10
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 2323
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca5f72f71dd19a70800000000000000
+      internalID: 8832083439172672197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_11
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 2323
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79149783a5e2e9a0800000000000000
+      internalID: -6205144846046062211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_12
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 2323
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66e48a5c81eeaba0800000000000000
+      internalID: -6075670854345890196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_13
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 2323
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0bc52884d67e0e0800000000000000
+      internalID: -2240702131401346833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_14
+      rect:
+        serializedVersion: 2
+        x: 2689
+        y: 2323
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af1f00c3617a5e50800000000000000
+      internalID: 6798871260707102633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_15
+      rect:
+        serializedVersion: 2
+        x: 3223
+        y: 2323
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd97a4b5d28a93230800000000000000
+      internalID: 3619108688327506395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_16
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 2323
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2bc3008a75e76a0800000000000000
+      internalID: -6449621237277871375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_17
+      rect:
+        serializedVersion: 2
+        x: 4291
+        y: 2323
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46830804b339fce0800000000000000
+      internalID: -1371007763236026806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1549
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274d5e6b4b33cdcd0800000000000000
+      internalID: -2532092039233416078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_19
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1549
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ddf7b7ddd0dd0f0800000000000000
+      internalID: -1090700289842881228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_20
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 1549
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a985f550779f462e0800000000000000
+      internalID: -2133306033880213350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_21
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 1549
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ee12b2486eee610800000000000000
+      internalID: 1652511568625266309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_22
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 1549
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea714fb0efe2afe20800000000000000
+      internalID: 3385069738579466158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_23
+      rect:
+        serializedVersion: 2
+        x: 2689
+        y: 1549
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4afa1fd8e4db7f0800000000000000
+      internalID: -595233204190862099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_24
+      rect:
+        serializedVersion: 2
+        x: 3223
+        y: 1549
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08b5322fb87bb3d0800000000000000
+      internalID: -3189823148753831924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_25
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 1549
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4add0989ce0f341a0800000000000000
+      internalID: -6826347711200961116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_26
+      rect:
+        serializedVersion: 2
+        x: 4291
+        y: 1549
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b667e99d650c934e0800000000000000
+      internalID: -2001357080138713493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_27
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 775
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f17a863f6469590800000000000000
+      internalID: -7667863304304910571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_28
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 775
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55eea08c90807750800000000000000
+      internalID: 6300677288353523035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_29
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 775
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23848ee717efcf5c0800000000000000
+      internalID: -4180186590692751310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_30
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 775
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6851fc36aa2f9f1b0800000000000000
+      internalID: -5622195846162475642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_31
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 775
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17d6d502b9d56cf0800000000000000
+      internalID: -259562044878563554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_32
+      rect:
+        serializedVersion: 2
+        x: 2689
+        y: 775
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df06c45de76029950800000000000000
+      internalID: 6454228357789540605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_33
+      rect:
+        serializedVersion: 2
+        x: 3223
+        y: 775
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5e138f3626db220800000000000000
+      internalID: 2503265149393167854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_34
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 775
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af13494c3b10b600800000000000000
+      internalID: 481915105869766563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_35
+      rect:
+        serializedVersion: 2
+        x: 4291
+        y: 775
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d59146b17e5eb580800000000000000
+      internalID: -8809499978608044589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_36
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7c64ccfa1e9dea0800000000000000
+      internalID: -5847394496001161239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_37
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 1
+        width: 488
+        height: 768
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48b33a0b96aff5a0800000000000000
+      internalID: -6485281753568921523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_38
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 1
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6457593b620ec7610800000000000000
+      internalID: 1620416422772831558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_39
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 1
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ba69301d4643a30800000000000000
+      internalID: 4194088001859922779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_40
+      rect:
+        serializedVersion: 2
+        x: 2155
+        y: 1
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5562566fce3aa0a0800000000000000
+      internalID: -6869609221104442022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_41
+      rect:
+        serializedVersion: 2
+        x: 2689
+        y: 1
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa562efa4983c050800000000000000
+      internalID: 5819646098677324528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_42
+      rect:
+        serializedVersion: 2
+        x: 3223
+        y: 1
+        width: 488
+        height: 771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4b87f6831e1f0f0800000000000000
+      internalID: -1084838402714979088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_43
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 1
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d985b91ee7c12330800000000000000
+      internalID: 3684445795613247955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ReB_SW_EX_Idle_44
+      rect:
+        serializedVersion: 2
+        x: 4291
+        y: 1
+        width: 488
+        height: 769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7f5e3954b107b80800000000000000
+      internalID: -8399183319397959754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ReB_SW_EX_Idle_0: 3270739514196393736
+      ReB_SW_EX_Idle_1: 4415802853725268817
+      ReB_SW_EX_Idle_10: 8832083439172672197
+      ReB_SW_EX_Idle_11: -6205144846046062211
+      ReB_SW_EX_Idle_12: -6075670854345890196
+      ReB_SW_EX_Idle_13: -2240702131401346833
+      ReB_SW_EX_Idle_14: 6798871260707102633
+      ReB_SW_EX_Idle_15: 3619108688327506395
+      ReB_SW_EX_Idle_16: -6449621237277871375
+      ReB_SW_EX_Idle_17: -1371007763236026806
+      ReB_SW_EX_Idle_18: -2532092039233416078
+      ReB_SW_EX_Idle_19: -1090700289842881228
+      ReB_SW_EX_Idle_2: 6669164145571469768
+      ReB_SW_EX_Idle_20: -2133306033880213350
+      ReB_SW_EX_Idle_21: 1652511568625266309
+      ReB_SW_EX_Idle_22: 3385069738579466158
+      ReB_SW_EX_Idle_23: -595233204190862099
+      ReB_SW_EX_Idle_24: -3189823148753831924
+      ReB_SW_EX_Idle_25: -6826347711200961116
+      ReB_SW_EX_Idle_26: -2001357080138713493
+      ReB_SW_EX_Idle_27: -7667863304304910571
+      ReB_SW_EX_Idle_28: 6300677288353523035
+      ReB_SW_EX_Idle_29: -4180186590692751310
+      ReB_SW_EX_Idle_3: -262951620834939359
+      ReB_SW_EX_Idle_30: -5622195846162475642
+      ReB_SW_EX_Idle_31: -259562044878563554
+      ReB_SW_EX_Idle_32: 6454228357789540605
+      ReB_SW_EX_Idle_33: 2503265149393167854
+      ReB_SW_EX_Idle_34: 481915105869766563
+      ReB_SW_EX_Idle_35: -8809499978608044589
+      ReB_SW_EX_Idle_36: -5847394496001161239
+      ReB_SW_EX_Idle_37: -6485281753568921523
+      ReB_SW_EX_Idle_38: 1620416422772831558
+      ReB_SW_EX_Idle_39: 4194088001859922779
+      ReB_SW_EX_Idle_4: -2737819363717703776
+      ReB_SW_EX_Idle_40: -6869609221104442022
+      ReB_SW_EX_Idle_41: 5819646098677324528
+      ReB_SW_EX_Idle_42: -1084838402714979088
+      ReB_SW_EX_Idle_43: 3684445795613247955
+      ReB_SW_EX_Idle_44: -8399183319397959754
+      ReB_SW_EX_Idle_5: -1370711130019715561
+      ReB_SW_EX_Idle_6: 4587223760265068330
+      ReB_SW_EX_Idle_7: -465726684126863330
+      ReB_SW_EX_Idle_8: -496944203909878541
+      ReB_SW_EX_Idle_9: 1793684433605494681
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
