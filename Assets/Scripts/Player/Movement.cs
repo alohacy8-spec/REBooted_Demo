@@ -10,7 +10,7 @@ namespace Player {
         public float dashPercentage = 2f;
 
         // Jumping:
-        public float jumpForce = 20f;
+        public float jumpForce = 40f;
         public float fallDelay = 0.1f;
         private float jumpTimer = 0f;
 
@@ -19,7 +19,8 @@ namespace Player {
         public LayerMask groundLayer;
 
         // number of times character can jump in air:
-        private int canJump = 3;
+        public int maxJumps = 1;
+        private int canJump = 1;
         private bool canMove = true;
         private bool facingRight = true;
         private bool isGrounded;
@@ -92,17 +93,15 @@ namespace Player {
         }
 
         public void Jump() {
-            if (canJump > 1 && jumpTimer > 0f || jumpTimer == -0.1f) {
-                canJump--;
-                animate.SetBool("isJumping", false);
-                animate.SetBool("isFalling", true);
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-            } else if (canJump > 1) {
-                canJump--;
+            if (canJump <= 0) return;
+            bool jumpedFromGround = isGrounded;
+            canJump--;
+            isGrounded = false;
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+            animate.SetBool("isJumping", jumpedFromGround);
+            animate.SetBool("isFalling", !jumpedFromGround);
+            if (jumpedFromGround) {
                 jumpTimer = Time.time + fallDelay;
-                animate.SetBool("isFalling", false);
-                animate.SetBool("isJumping", true);
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
             }
         }
 
@@ -126,9 +125,9 @@ namespace Player {
         }
 
         public void FixedUpdate() {
-            isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+            isGrounded = rb.linearVelocity.y <= 0f && Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
             if (isGrounded) {
-                canJump = 2;
+                canJump = maxJumps;
                 jumpTimer = 0f; 
                 animate.SetBool("isFalling", false);
                 animate.SetBool("isJumping", false); 

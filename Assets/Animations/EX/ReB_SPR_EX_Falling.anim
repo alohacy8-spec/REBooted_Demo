@@ -44,7 +44,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 964552260
+        value: 1.5757042e+9
         inSlope: 0
         outSlope: 0
         tangentMode: 69
@@ -65,7 +65,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -0.70114756
+        value: -0.6600189
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -75,7 +75,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: managedReferences[5253220520106655854].m_LocalBounds.m_Center.x
+    attribute: managedReferences[5253220523048697964].m_LocalBounds.m_Center.x
     path: FallingShadow
     classID: 114
     script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
@@ -86,7 +86,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 2.5411358
+        value: 2.5674405
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -96,7 +96,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: managedReferences[5253220520106655854].m_LocalBounds.m_Extent.x
+    attribute: managedReferences[5253220523048697964].m_LocalBounds.m_Extent.x
     path: FallingShadow
     classID: 114
     script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
@@ -107,7 +107,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -0.6982579
+        value: -0.6940732
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -117,7 +117,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: managedReferences[5253220520106655854].m_LocalBounds.m_Center.y
+    attribute: managedReferences[5253220523048697964].m_LocalBounds.m_Center.y
     path: FallingShadow
     classID: 114
     script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
@@ -128,7 +128,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 2.924788
+        value: 2.8899465
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -138,32 +138,11 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: managedReferences[5253220520106655854].m_LocalBounds.m_Extent.y
+    attribute: managedReferences[5253220523048697964].m_LocalBounds.m_Extent.y
     path: FallingShadow
     classID: 114
     script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
     flags: 4
-  - serializedVersion: 2
-    curve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: Infinity
-        outSlope: Infinity
-        tangentMode: 103
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    attribute: m_Enabled
-    path: FallingShadow
-    classID: 114
-    script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
-    flags: 0
   m_PPtrCurves:
   - serializedVersion: 2
     curve:
@@ -183,16 +162,6 @@ AnimationClip:
     genericBindings:
     - serializedVersion: 2
       path: 0
-      attribute: 3305885265
-      script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
-      typeID: 114
-      customType: 24
-      isPPtrCurve: 0
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-      metaData: 0
-    - serializedVersion: 2
-      path: 2287343927
       attribute: 3305885265
       script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
       typeID: 114
@@ -223,7 +192,7 @@ AnimationClip:
       metaData: 0
     - serializedVersion: 2
       path: 2287343927
-      attribute: 3673445052
+      attribute: 1827759230
       script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
       typeID: 114
       customType: 0
@@ -233,7 +202,7 @@ AnimationClip:
       metaData: 0
     - serializedVersion: 2
       path: 2287343927
-      attribute: 919847497
+      attribute: 2161570955
       script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
       typeID: 114
       customType: 0
@@ -243,7 +212,7 @@ AnimationClip:
       metaData: 0
     - serializedVersion: 2
       path: 2287343927
-      attribute: 2918408746
+      attribute: 469128424
       script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
       typeID: 114
       customType: 0
@@ -253,7 +222,7 @@ AnimationClip:
       metaData: 0
     - serializedVersion: 2
       path: 2287343927
-      attribute: 1104474847
+      attribute: 4157719581
       script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
       typeID: 114
       customType: 0
@@ -311,7 +280,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 964552260
+        value: 1.5757042e+9
         inSlope: 0
         outSlope: 0
         tangentMode: 69
@@ -332,7 +301,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -0.70114756
+        value: -0.6600189
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -342,7 +311,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: managedReferences[5253220520106655854].m_LocalBounds.m_Center.x
+    attribute: managedReferences[5253220523048697964].m_LocalBounds.m_Center.x
     path: FallingShadow
     classID: 114
     script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
@@ -353,7 +322,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 2.5411358
+        value: 2.5674405
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -363,7 +332,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: managedReferences[5253220520106655854].m_LocalBounds.m_Extent.x
+    attribute: managedReferences[5253220523048697964].m_LocalBounds.m_Extent.x
     path: FallingShadow
     classID: 114
     script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
@@ -374,7 +343,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -0.6982579
+        value: -0.6940732
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -384,7 +353,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: managedReferences[5253220520106655854].m_LocalBounds.m_Center.y
+    attribute: managedReferences[5253220523048697964].m_LocalBounds.m_Center.y
     path: FallingShadow
     classID: 114
     script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
@@ -395,7 +364,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 2.924788
+        value: 2.8899465
         inSlope: 0
         outSlope: 0
         tangentMode: 136
@@ -405,32 +374,11 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    attribute: managedReferences[5253220520106655854].m_LocalBounds.m_Extent.y
+    attribute: managedReferences[5253220523048697964].m_LocalBounds.m_Extent.y
     path: FallingShadow
     classID: 114
     script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
     flags: 4
-  - serializedVersion: 2
-    curve:
-      serializedVersion: 2
-      m_Curve:
-      - serializedVersion: 3
-        time: 0
-        value: 1
-        inSlope: Infinity
-        outSlope: Infinity
-        tangentMode: 103
-        weightedMode: 0
-        inWeight: 0
-        outWeight: 0
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-    attribute: m_Enabled
-    path: FallingShadow
-    classID: 114
-    script: {fileID: 11500000, guid: 7db70e0ea77f5ac47a8f4565a9406397, type: 3}
-    flags: 0
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
